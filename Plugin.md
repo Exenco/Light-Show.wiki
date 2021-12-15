@@ -59,3 +59,7 @@ Just some global values for the fixtures to go by.\
 `NoPermission` - No permission message.\
 `NotAllowed` - Not allowed message.\
 `Relaod` - Reload message.
+
+## Sub-Configs
+
+-> Some other time
