@@ -1,5 +1,10 @@
-Hey, firstly thanks for taking interest in this plugin.
+Hey, firstly thanks for taking interest in this plugin.\
 Secondly I'd like to say, that creating an actual show is a lot of work. So be prepared.
+
+## Version
+
+Currently only supporting Minecraft 1.17.1.\
+You won't need any dependencies.
 
 ## How it works
 
