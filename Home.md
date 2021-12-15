@@ -1,2 +1,6 @@
 Hey, firstly thanks for taking interest in this plugin.
 Secondly I'd like to say, that creating an actual show is a lot of work. So be prepared.
+
+## How it works
+
+The plugin receives DMX signals via Art-Net (_"control signals via internet"_) which are then parsed into the actual fixtures (_"lights"_). Each fixture has a specific coding which I'll upload later. For now please stick to the ones I sent in Discord.
