@@ -7,4 +7,4 @@ The plugin receives DMX signals via Art-Net (_"control signals via internet"_) w
 
 ## Drawbacks
 
-This is Minecraft and Minecraft is not supporting random lightshows. Quite the contrary, Minecrafts rendering is really really bad. Please be prepared for that not everything you imagine is going to be possible.
+This is Minecraft and Minecraft is not supporting random lightshows. Quite the contrary, Minecrafts rendering is really really bad. Please acknowledge that not everything you imagine is going to be possible.
