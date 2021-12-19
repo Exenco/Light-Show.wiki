@@ -33,7 +33,7 @@ Both these messages work with fixture `SongSelector`.\
 `Stopping` - Information message that Art-Net is stopping.\
 `AlreadyStopped` - Information message that Art-net has already stopped.
 
-### DmxUniverses
+### DmxEntries
 Here you enter what file in `plugins/Light-Show/DmxEntries` is what universe.\
 For example:
 ```
