@@ -1,11 +1,13 @@
 ## Commands
-Every command begins with `/show`:\
-`/show` - Displays information about the current song.\
-`/show reload` - Reloads the plugin.\
-`/show start` - Starts Art-Net.\
-`/show stop` - Stop Art-Net.\
-`/show toggle` - Toggles if a player can see the show.\
-`/show warning` - Displays photosensitivity warning.
+Every command begins with `/show`:
+| Command | Permission | Description |
+|:-------:|:----------:|:----------- |
+| `/show` | `lightshow.show` | Displays information about the current song. |
+| `/show reload` | `lightshow.reload` | Reloads the plugin. |
+| `/show start` | `lightshow.start` | Starts Art-Net. |
+| `/show stop` | `lightshow.stop` | Stop Art-Net. |
+| `/show toggle` | `lightshow.toggle` | Toggles if a player can see the show. |
+| `/show warning` | `lightshow.warning` | Displays photosensitivity warning. |
 
 ## Config
 Yes, against the mainstream I'm not using the popular YAML format. I just prefer JSON. (Shouldn't be too hard to understand)
