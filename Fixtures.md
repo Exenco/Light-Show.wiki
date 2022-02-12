@@ -35,6 +35,22 @@ Creates simple function of switching a block on and off.
 | ------: |:---------:|:----:| :----:|
 |     001 | Enabled   | HTP  | 8 bit |
 
+# Crystal
+## Description
+Uses an end crystal to summon a beam.
+
+## Config
+`MaxDistance`:`String` - maximum distance for the beam.
+
+## Coding
+| Channel | Name      | Type | Size      |
+| ------: |:---------:|:----:| :--------:|
+|     001 | Distance  | HTP  | 8 bit     |
+|     002 | Pan       | LTP  | 16 bit hi |
+|     003 | Pan 2     | LTP  | 16 bit lo |
+|     004 | Tilt      | LTP  | 16 bit hi |
+|     005 | Tilt 2    | LTP  | 16 bit lo |
+
 # FireworkLauncher
 ## Description
 Pretty self explanatory: Sets of firework.
