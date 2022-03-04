@@ -4,7 +4,8 @@ Secondly I'd like to say, that creating an actual show is a lot of work. So be p
 ## Version
 
 Version 1.0 only supports Minecraft 1.17.1.\
-Version 1.1 only supports Minecraft 1.18.1.\
+Version 1.1.1 only supports Minecraft 1.18.1.\
+Version 1.1.2 only supports Minecraft 1.18.2.\
 You won't need any dependencies in both cases.
 
 ## How it works
