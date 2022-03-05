@@ -49,7 +49,7 @@ For example:
   "Filename": Fireworks
 }
 ```
-Corresponds to the file `Universe1.json` being universe 1 and file `Fireworks.json` being universe 2. Universe1 thowever has an offset of 30, meaning every dmxId is being positively offset by 30. (Not having offset entry corresponds to offset 0)
+Corresponds to the file `Universe1.json` being universe 1 and file `Fireworks.json` being universe 2. Universe1 however has an offset of 30, meaning every dmxId is being positively offset by 30. (Not having offset entry corresponds to offset 0)
 
 ### EffectSettings
 Just some global values for the fixtures to go by.\
