@@ -40,12 +40,12 @@ Here you enter what file in `plugins/Light-Show/DmxEntries` is what universe.\
 For example:
 ```
 {
-  "Id": 1,
+  "Universe": 1,
   "Filename": Universe1,
   "Offset": 30
 },
 {
-  "Id": 2,
+  "Universe": 2,
   "Filename": Fireworks
 }
 ```
