@@ -12,7 +12,7 @@ The short answer is long. The long answer is it varies based on your familiarity
 
 ## What about performance?
 
-Although the plugin possesses the capability to cause servers and clients to crash, it ultimately rests upon the user to create showcases within the limits of their server's capacity, akin to any typical user activity. Notably, the plugin operates asynchronously with the primary Minecraft tick, thereby avoiding direct manipulation of the tick speed.
+Although the plugin possesses the capability to cause servers and clients to crash, it ultimately rests upon the user to create shows within the limits of their server's capacity, akin to any typical user activity. Notably, the plugin operates asynchronously with the primary Minecraft tick, thereby avoiding direct manipulation of the tick speed.
 
 ## How does this work?
 
