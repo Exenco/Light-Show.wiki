@@ -14,6 +14,10 @@ The short answer is long. The long answer is it varies based on your familiarity
 
 Although the plugin possesses the capability to cause servers and clients to crash, it ultimately rests upon the user to create shows within the limits of their server's capacity, akin to any typical user activity. Notably, the plugin operates asynchronously with the primary Minecraft tick, thereby avoiding direct manipulation of the tick speed.
 
+## Does this work on version 1.X.X?
+
+The most recent version of the plugin will consistently align with the latest Paper release available at the time of its own release. This also means the plugin might not work on older versions because it is using a feature Mojang had not added yet. If that is not the case however, any capable developer should find it relatively straightforward to adapt this plugin to various Minecraft releases.
+
 ## How does this work?
 
 The plugin essentially sets up fixtures and creates an interface using Art-Net for light control software to 'speak' to. This enables users to design a light show within Minecraft much like they would in a real-world setting.
